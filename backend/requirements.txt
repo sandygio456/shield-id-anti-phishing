@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+scikit-learn
+pydantic
+python-multipart
+pillow
+pytesseract
+psycopg[binary]

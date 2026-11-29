@@ -1,0 +1,261 @@
+id,text,label,label_name,category
+1,Undangan pernikahan digital kami silakan buka kartu dan lokasi di Undangan_Pernikahan_Resmi.apk,1,phishing,Malware (.APK)
+2,Halo kak paket JNE atas nama kakak gagal dikirim alamat tidak lengkap cek foto resi di Lihat_Foto_Resi.apk,1,phishing,Malware (.APK)
+3,Pemberitahuan tilang elektronik ETLE Polri kendaraan Anda melanggar marka buka surat di Surat_Tilang_ETLE.apk,1,phishing,Malware (.APK)
+4,Selamat Anda lolos seleksi administrasi BUMN silakan unduh kartu peserta ujian di Kartu_Peserta_BUMN.apk,1,phishing,Malware (.APK)
+5,Tagihan listrik PLN bulan ini menunggak segera cek rincian pemutusan di Cek_Tagihan_PLN.apk,1,phishing,Malware (.APK)
+6,Paket J&T Express tertahan di gudang sortir silakan konfirmasi alamat pengiriman melalui Aplikasi_Kurir_JNT.apk,1,phishing,Malware (.APK)
+7,Kami mengundang Bapak Ibu menghadiri acara syukuran keluarga buka detail undangan di Undangan_Syukuran.apk,1,phishing,Malware (.APK)
+8,Surat panggilan wawancara kerja PT Pertamina Persero unduh jadwal dan berkas di Panggilan_Kerja.apk,1,phishing,Malware (.APK)
+9,Laporan mutasi rekening bulanan Anda sudah terbit silakan buka lampiran PDF di Mutasi_Rekening_Bulanan.apk,1,phishing,Malware (.APK)
+10,Info BPJS Kesehatan kepesertaan Anda dinonaktifkan sementara perbarui kartu digital di Update_BPJS.apk,1,phishing,Malware (.APK)
+11,Kurir SiCepat mencoba mengirim paket hari ini namun rumah kosong lihat bukti foto paket di Bukti_Paket.apk,1,phishing,Malware (.APK)
+12,Surat pemberitahuan pajak DJP Online segera periksa SPT tahunan Anda di Dokumen_Pajak_DJP.apk,1,phishing,Malware (.APK)
+13,Undangan rapat komite sekolah dan pembagian rapor semester ini silakan buka Undangan_Rapor.apk,1,phishing,Malware (.APK)
+14,Voice note pesan suara masuk dari nomor tidak dikenal putar rekaman di Voice_Message_WA.apk,1,phishing,Malware (.APK)
+15,Bukti transfer pembayaran sudah saya kirim ya kak silakan dicek pada lampiran Bukti_Transfer_BCA.apk,1,phishing,Malware (.APK)
+16,Peringatan pemblokiran kartu kredit otomatis unduh formulir pembatalan di Form_Batal_Kartu.apk,1,phishing,Malware (.APK)
+17,Paket Shopee Express COD gagal diantar kurir silakan lihat foto resi di Resi_Shopee_Express.apk,1,phishing,Malware (.APK)
+18,Pengumuman penerima beasiswa pendidikan nasional unduh SK penetapan di SK_Beasiswa_2026.apk,1,phishing,Malware (.APK)
+19,Katalog promo diskon akhir tahun khusus member silakan instal di Katalog_Promo_Member.apk,1,phishing,Malware (.APK)
+20,Surat keputusan kenaikan gaji berkala ASN silakan cek lampiran di SK_Kenaikan_Gaji.apk,1,phishing,Malware (.APK)
+21,Notifikasi pengiriman kargo Anteraja tertunda verifikasi alamat pada file Resi_Anteraja_ID.apk,1,phishing,Malware (.APK)
+22,Undangan walimatul ursy digital kami harap kehadirannya buka di Undangan_Digital_Kami.apk,1,phishing,Malware (.APK)
+23,Foto bukti kecelakaan kendaraan kerabat Anda silakan buka file Foto_Kejadian.apk,1,phishing,Malware (.APK)
+24,Tagihan cicilan pinjaman online jatuh tempo hari ini lihat rincian di Tagihan_Kredit.apk,1,phishing,Malware (.APK)
+25,Konfirmasi pengiriman dokumen penting kantor pos lihat nomor resi di Pos_Indonesia_Resi.apk,1,phishing,Malware (.APK)
+26,Surat edaran resmi dinas pendidikan silakan unduh lampiran Surat_Edaran_Resmi.apk,1,phishing,Malware (.APK)
+27,INFO PENTING tarif transaksi Bank BRI berubah menjadi Rp150.000/bulan jika tidak setuju batalkan di http://brii-layanan-nasabah.xyz,1,phishing,Phishing Perbankan
+28,Nasabah BCA Yth rekening Anda terdeteksi login mencurigakan segera verifikasi PIN di http://bcaa-verifikasi-akun.xyz/login,1,phishing,Phishing Perbankan
+29,Peringatan Bank Mandiri akun Livin Anda akan diblokir dalam 2 jam segera aktifkan ulang di http://mandirii-update.top,1,phishing,Phishing Perbankan
+30,Nasabah BNI Yth biaya administrasi bulanan naik menjadi Rp150.000 klik http://bni-konfirmasi-tarif.icu untuk tetap gratis,1,phishing,Phishing Perbankan
+31,Rekening tabungan Anda dibekukan sementara karena pembaruan sistem segera isi data di http://cek-rekening-bank.click,1,phishing,Phishing Perbankan
+32,Selamat nasabah BRI Anda mendapat poin undian berhadiah mobil tukarkan sekarang di http://poin-bri-hadiah.vip,1,phishing,Phishing Perbankan
+33,Transaksi debit sebesar Rp4.850.000 sedang diproses jika bukan Anda segera batalkan melalui https://bit.ly/batal-transaksi-bank,1,phishing,Phishing Perbankan
+34,Kartu ATM Anda akan kedaluwarsa hari ini lakukan pembaruan masa aktif secara online di http://update-kartu-atm.xyz,1,phishing,Phishing Perbankan
+35,Layanan m-Banking Anda mengalami pembatasan akses segera masukkan kode OTP dan PIN di http://aktivasi-mbanking.icu,1,phishing,Phishing Perbankan
+36,Pemberitahuan resmi perubahan skema biaya transfer antarbank Rp150.000 per bulan konfirmasi di https://tinyurl.com/ubah-tarif-bank,1,phishing,Phishing Perbankan
+37,Akun mobile banking terdeteksi perangkat baru segera amankan saldo rekening Anda di http://bcaa-keamanan-akun.top,1,phishing,Phishing Perbankan
+38,Nasabah terhormat segera lakukan pengkinian data NIK dan nomor rekening agar tidak terblokir di http://pengkinian-data-nasabah.xyz,1,phishing,Phishing Perbankan
+39,Pengembalian dana transaksi gagal sebesar Rp2.300.000 siap dicairkan klaim segera melalui http://refund-bank-id.click,1,phishing,Phishing Perbankan
+40,Peringatan keamanan sistem perbankan akses Anda ditangguhkan verifikasi ulang di http://brii-mobile-support.icu,1,phishing,Phishing Perbankan
+41,Konfirmasi perubahan limit transfer harian rekening Anda segera setujui atau batalkan di https://s.id/konfirmasi-limit-bank,1,phishing,Phishing Perbankan
+42,Selamat Anda terpilih sebagai nasabah prioritas bebas biaya admin daftar ulang di http://prioritas-nasabah.vip,1,phishing,Phishing Perbankan
+43,Deteksi aktivitas tidak wajar pada kartu debit Anda segera verifikasi kode CVV di http://verifikasi-kartu-debit.xyz,1,phishing,Phishing Perbankan
+44,Saldo rekening Anda akan terpotong otomatis Rp150.000 setiap bulan untuk layanan asuransi batalkan di http://batal-asuransi-bank.top,1,phishing,Phishing Perbankan
+45,Pembaruan sistem keamanan BI-FAST wajib dilakukan seluruh nasabah melalui tautan http://update-bifast-nasabah.icu,1,phishing,Phishing Perbankan
+46,Nomor HP yang terdaftar pada rekening Anda akan dihapus segera pertahankan akses di http://jaga-akses-rekening.click,1,phishing,Phishing Perbankan
+47,Aktivasi fitur perlindungan saldo gratis segera masukkan user ID dan password di http://mandirii-proteksi.xyz,1,phishing,Phishing Perbankan
+48,Notifikasi transfer masuk Rp7.500.000 tertahan verifikasi identitas penerima di https://cutt.ly/terima-dana-masuk,1,phishing,Phishing Perbankan
+49,Rekening Anda masuk daftar penutupan otomatis OJK segera ajukan sanggahan di http://sanggah-blokir-rekening.top,1,phishing,Phishing Perbankan
+50,Layanan SMS Banking dinonaktifkan beralih ke versi baru melalui tautan resmi http://migrasi-mbanking-id.icu,1,phishing,Phishing Perbankan
+51,Peringatan mendesak percobaan reset password rekening dari lokasi asing batalkan di http://bcaa-alert-security.xyz,1,phishing,Phishing Perbankan
+52,Klaim bunga bonus tabungan akhir tahun khusus nasabah aktif di http://bonus-tabungan-bank.vip,1,phishing,Phishing Perbankan
+53,Selamat nomor WhatsApp Anda terpilih memenangkan hadiah undian Rp10.000.000 klaim sekarang di http://hadiah-resmi-wa.xyz,1,phishing,Rekayasa Sosial / OTP
+54,Bansos PKH dan BPNT tahap akhir cair Rp900.000 segera cek NIK dan daftar pencairan di http://cek-bansos-kemensos.icu,1,phishing,Rekayasa Sosial / OTP
+55,Akun DANA Anda mendapatkan saldo cashback Rp1.500.000 klaim sebelum hangus masukkan kode OTP di https://bit.ly/klaim-saldo-dana,1,phishing,Rekayasa Sosial / OTP
+56,Subsidi bantuan pulsa dan kuota internet gratis 100GB dari pemerintah ambil sekarang di http://kuota-gratis-pemerintah.top,1,phishing,Rekayasa Sosial / OTP
+57,Halo kak maaf tadi saya salah kirim kode OTP 6 digit ke nomor kakak tolong balas cepat ya sangat mendesak,1,phishing,Rekayasa Sosial / OTP
+58,Selamat akun Shopee Anda memenangkan undian gebyar Rp5.000.000 konfirmasi nomor rekening di http://gebyar-hadiah-belanja.xyz,1,phishing,Rekayasa Sosial / OTP
+59,Pencairan dana bantuan UMKM Rp2.400.000 masih terbuka segera verifikasi KTP dan nomor HP di http://bantuan-umkm-cair.icu,1,phishing,Rekayasa Sosial / OTP
+60,Akun Instagram Anda dilaporkan melanggar hak cipta akan dihapus dalam 24 jam ajukan banding di http://ig-help-center-verify.top,1,phishing,Rekayasa Sosial / OTP
+61,Dompet digital OVO Anda terpilih mendapat voucher belanja Rp2.000.000 aktifkan segera di https://tinyurl.com/voucher-ovo-gratis,1,phishing,Rekayasa Sosial / OTP
+62,Pemberitahuan pemenang undian berhadiah mobil dari Telkomsel poin segera hubungi dan isi data di http://pemenang-poin-seluler.vip,1,phishing,Rekayasa Sosial / OTP
+63,Bantuan subsidi listrik gratis dan token PLN Rp500.000 untuk pelanggan rumah tangga klaim di http://token-pln-subsidi.click,1,phishing,Rekayasa Sosial / OTP
+64,Akun GoPay Anda terdeteksi login dari perangkat lain segera amankan dengan memasukkan PIN di http://gopay-aman-verifikasi.xyz,1,phishing,Rekayasa Sosial / OTP
+65,Lowongan kerja paruh waktu dari rumah gaji Rp500.000 per hari cukup like video daftar di https://bit.ly/kerja-sampingan-harian,1,phishing,Rekayasa Sosial / OTP
+66,Selamat Anda mendapatkan dana kaget Rp750.000 khusus hari ini segera cairkan ke e-wallet di http://dana-kaget-resmi.icu,1,phishing,Rekayasa Sosial / OTP
+67,Peringatan akun WhatsApp Anda akan dinonaktifkan karena spam segera verifikasi kode SMS di http://verifikasi-wa-support.top,1,phishing,Rekayasa Sosial / OTP
+68,Bantuan sosial pendidikan KIP Kuliah tambahan segera validasi data mahasiswa di http://validasi-kip-cair.xyz,1,phishing,Rekayasa Sosial / OTP
+69,Pinjaman dana tunai langsung cair tanpa agunan bunga 0 persen khusus nomor terpilih klik https://s.id/pinjaman-cepat-cair,1,phishing,Rekayasa Sosial / OTP
+70,Selamat nomor Anda mendapat hadiah ulang tahun provider sebesar Rp3.000.000 klaim di http://hadiah-ulangtahun-operator.vip,1,phishing,Rekayasa Sosial / OTP
+71,Tolong kirimkan kode verifikasi 6 digit yang baru masuk ke SMS Anda untuk sinkronisasi grup arisan,1,phishing,Rekayasa Sosial / OTP
+72,Cek status penerima bantuan sembako dan BLT pemerintah tahun ini langsung cair di http://daftar-blt-nasional.click,1,phishing,Rekayasa Sosial / OTP
+73,Akun Facebook Anda dibatasi sementara karena aktivitas tidak biasa konfirmasi identitas di http://fb-security-check.icu,1,phishing,Rekayasa Sosial / OTP
+74,Promo tebus murah motor listrik Rp1.000.000 khusus 50 pendaftar pertama bayar DP di https://cutt.ly/promo-motor-listrik,1,phishing,Rekayasa Sosial / OTP
+75,Selamat Anda terpilih mengikuti survei berhadiah saldo e-wallet Rp1.000.000 isi sekarang di http://survei-berhadiah-id.xyz,1,phishing,Rekayasa Sosial / OTP
+76,Notifikasi resmi pengembalian kelebihan bayar pajak segera isi nomor rekening pencairan di http://restitusi-pajak-online.top,1,phishing,Rekayasa Sosial / OTP
+77,Akun Telegram Anda akan dihapus otomatis dalam 12 jam jika tidak melakukan konfirmasi di http://telegram-verify-account.icu,1,phishing,Rekayasa Sosial / OTP
+78,Dapatkan komisi harian jutaan rupiah dari program afiliasi resmi daftar modal ringan di https://bit.ly/komisi-harian-resmi,1,phishing,Rekayasa Sosial / OTP
+79,Tolong dibuka dulu http://bcaa-portal-id.xyz,1,phishing,Zero-Day Typosquatting
+80,Cek berkas ini Dokumen_Penting_2026.apk,1,phishing,Zero-Day Malware (.APK)
+81,Silakan akses http://brii-akses-cepat.top,1,phishing,Zero-Day Typosquatting
+82,Lihat lampiran berikut File_Terlampir.apk,1,phishing,Zero-Day Malware (.APK)
+83,Buka tautan http://mandirii-info-baru.icu,1,phishing,Zero-Day Typosquatting
+84,Cek link https://bit.ly/akses-dokumen-26,1,phishing,Zero-Day Shortlink
+85,Periksa http://portal-layanan-cepat.xyz,1,phishing,Zero-Day TLD Berisiko
+86,Unduh lampiran Berkas_Persyaratan.apk,1,phishing,Zero-Day Malware (.APK)
+87,Undangan pernikahan digital kami silakan buka kartu dan lokasi di Undangan_Pernikahan_Resmi.apk batas waktu hari ini,1,phishing,Malware (.APK)
+88,Halo kak paket JNE atas nama kakak gagal dikirim alamat tidak lengkap cek foto resi di Lihat_Foto_Resi.apk mohon segera ditindaklanjuti,1,phishing,Malware (.APK)
+89,Pemberitahuan tilang elektronik ETLE Polri kendaraan Anda melanggar marka buka surat di Surat_Tilang_ETLE.apk info resmi layanan pelanggan,1,phishing,Malware (.APK)
+90,Selamat Anda lolos seleksi administrasi BUMN silakan unduh kartu peserta ujian di Kartu_Peserta_BUMN.apk jangan sampai terlewat,1,phishing,Malware (.APK)
+91,Tagihan listrik PLN bulan ini menunggak segera cek rincian pemutusan di Cek_Tagihan_PLN.apk segera konfirmasi sekarang,1,phishing,Malware (.APK)
+92,Paket J&T Express tertahan di gudang sortir silakan konfirmasi alamat pengiriman melalui Aplikasi_Kurir_JNT.apk batas waktu hari ini,1,phishing,Malware (.APK)
+93,Kami mengundang Bapak Ibu menghadiri acara syukuran keluarga buka detail undangan di Undangan_Syukuran.apk mohon segera ditindaklanjuti,1,phishing,Malware (.APK)
+94,Surat panggilan wawancara kerja PT Pertamina Persero unduh jadwal dan berkas di Panggilan_Kerja.apk info resmi layanan pelanggan,1,phishing,Malware (.APK)
+95,Laporan mutasi rekening bulanan Anda sudah terbit silakan buka lampiran PDF di Mutasi_Rekening_Bulanan.apk jangan sampai terlewat,1,phishing,Malware (.APK)
+96,Info BPJS Kesehatan kepesertaan Anda dinonaktifkan sementara perbarui kartu digital di Update_BPJS.apk segera konfirmasi sekarang,1,phishing,Malware (.APK)
+97,Kurir SiCepat mencoba mengirim paket hari ini namun rumah kosong lihat bukti foto paket di Bukti_Paket.apk batas waktu hari ini,1,phishing,Malware (.APK)
+98,Surat pemberitahuan pajak DJP Online segera periksa SPT tahunan Anda di Dokumen_Pajak_DJP.apk mohon segera ditindaklanjuti,1,phishing,Malware (.APK)
+99,Undangan rapat komite sekolah dan pembagian rapor semester ini silakan buka Undangan_Rapor.apk info resmi layanan pelanggan,1,phishing,Malware (.APK)
+100,Voice note pesan suara masuk dari nomor tidak dikenal putar rekaman di Voice_Message_WA.apk jangan sampai terlewat,1,phishing,Malware (.APK)
+101,Bukti transfer pembayaran sudah saya kirim ya kak silakan dicek pada lampiran Bukti_Transfer_BCA.apk segera konfirmasi sekarang,1,phishing,Malware (.APK)
+102,Peringatan pemblokiran kartu kredit otomatis unduh formulir pembatalan di Form_Batal_Kartu.apk batas waktu hari ini,1,phishing,Malware (.APK)
+103,Paket Shopee Express COD gagal diantar kurir silakan lihat foto resi di Resi_Shopee_Express.apk mohon segera ditindaklanjuti,1,phishing,Malware (.APK)
+104,Pengumuman penerima beasiswa pendidikan nasional unduh SK penetapan di SK_Beasiswa_2026.apk info resmi layanan pelanggan,1,phishing,Malware (.APK)
+105,Katalog promo diskon akhir tahun khusus member silakan instal di Katalog_Promo_Member.apk jangan sampai terlewat,1,phishing,Malware (.APK)
+106,Surat keputusan kenaikan gaji berkala ASN silakan cek lampiran di SK_Kenaikan_Gaji.apk segera konfirmasi sekarang,1,phishing,Malware (.APK)
+107,Notifikasi pengiriman kargo Anteraja tertunda verifikasi alamat pada file Resi_Anteraja_ID.apk batas waktu hari ini,1,phishing,Malware (.APK)
+108,Undangan walimatul ursy digital kami harap kehadirannya buka di Undangan_Digital_Kami.apk mohon segera ditindaklanjuti,1,phishing,Malware (.APK)
+109,Foto bukti kecelakaan kendaraan kerabat Anda silakan buka file Foto_Kejadian.apk info resmi layanan pelanggan,1,phishing,Malware (.APK)
+110,Tagihan cicilan pinjaman online jatuh tempo hari ini lihat rincian di Tagihan_Kredit.apk jangan sampai terlewat,1,phishing,Malware (.APK)
+111,Konfirmasi pengiriman dokumen penting kantor pos lihat nomor resi di Pos_Indonesia_Resi.apk segera konfirmasi sekarang,1,phishing,Malware (.APK)
+112,Surat edaran resmi dinas pendidikan silakan unduh lampiran Surat_Edaran_Resmi.apk batas waktu hari ini,1,phishing,Malware (.APK)
+113,INFO PENTING tarif transaksi Bank BRI berubah menjadi Rp150.000/bulan jika tidak setuju batalkan di http://brii-layanan-nasabah.xyz mohon segera ditindaklanjuti,1,phishing,Phishing Perbankan
+114,Nasabah BCA Yth rekening Anda terdeteksi login mencurigakan segera verifikasi PIN di http://bcaa-verifikasi-akun.xyz/login info resmi layanan pelanggan,1,phishing,Phishing Perbankan
+115,Peringatan Bank Mandiri akun Livin Anda akan diblokir dalam 2 jam segera aktifkan ulang di http://mandirii-update.top jangan sampai terlewat,1,phishing,Phishing Perbankan
+116,Nasabah BNI Yth biaya administrasi bulanan naik menjadi Rp150.000 klik http://bni-konfirmasi-tarif.icu untuk tetap gratis segera konfirmasi sekarang,1,phishing,Phishing Perbankan
+117,Rekening tabungan Anda dibekukan sementara karena pembaruan sistem segera isi data di http://cek-rekening-bank.click batas waktu hari ini,1,phishing,Phishing Perbankan
+118,Selamat nasabah BRI Anda mendapat poin undian berhadiah mobil tukarkan sekarang di http://poin-bri-hadiah.vip mohon segera ditindaklanjuti,1,phishing,Phishing Perbankan
+119,Transaksi debit sebesar Rp4.850.000 sedang diproses jika bukan Anda segera batalkan melalui https://bit.ly/batal-transaksi-bank info resmi layanan pelanggan,1,phishing,Phishing Perbankan
+120,Kartu ATM Anda akan kedaluwarsa hari ini lakukan pembaruan masa aktif secara online di http://update-kartu-atm.xyz jangan sampai terlewat,1,phishing,Phishing Perbankan
+121,Layanan m-Banking Anda mengalami pembatasan akses segera masukkan kode OTP dan PIN di http://aktivasi-mbanking.icu segera konfirmasi sekarang,1,phishing,Phishing Perbankan
+122,Pemberitahuan resmi perubahan skema biaya transfer antarbank Rp150.000 per bulan konfirmasi di https://tinyurl.com/ubah-tarif-bank batas waktu hari ini,1,phishing,Phishing Perbankan
+123,Akun mobile banking terdeteksi perangkat baru segera amankan saldo rekening Anda di http://bcaa-keamanan-akun.top mohon segera ditindaklanjuti,1,phishing,Phishing Perbankan
+124,Nasabah terhormat segera lakukan pengkinian data NIK dan nomor rekening agar tidak terblokir di http://pengkinian-data-nasabah.xyz info resmi layanan pelanggan,1,phishing,Phishing Perbankan
+125,Pengembalian dana transaksi gagal sebesar Rp2.300.000 siap dicairkan klaim segera melalui http://refund-bank-id.click jangan sampai terlewat,1,phishing,Phishing Perbankan
+126,Peringatan keamanan sistem perbankan akses Anda ditangguhkan verifikasi ulang di http://brii-mobile-support.icu segera konfirmasi sekarang,1,phishing,Phishing Perbankan
+127,Konfirmasi perubahan limit transfer harian rekening Anda segera setujui atau batalkan di https://s.id/konfirmasi-limit-bank batas waktu hari ini,1,phishing,Phishing Perbankan
+128,Selamat Anda terpilih sebagai nasabah prioritas bebas biaya admin daftar ulang di http://prioritas-nasabah.vip mohon segera ditindaklanjuti,1,phishing,Phishing Perbankan
+129,Deteksi aktivitas tidak wajar pada kartu debit Anda segera verifikasi kode CVV di http://verifikasi-kartu-debit.xyz info resmi layanan pelanggan,1,phishing,Phishing Perbankan
+130,Saldo rekening Anda akan terpotong otomatis Rp150.000 setiap bulan untuk layanan asuransi batalkan di http://batal-asuransi-bank.top jangan sampai terlewat,1,phishing,Phishing Perbankan
+131,Halo kak tolong cek draf jadwal rapat koordinasi minggu depan di Google Docs yang kemarin kita bahas,0,normal,Pesan Normal
+132,Pengingat pengisian Kartu Rencana Studi KRS semester genap ditutup besok melalui portal SIAKAD kampus,0,normal,Pesan Normal
+133,Selamat pagi pak izin mengonfirmasi jadwal bimbingan skripsi hari Kamis pukul 10.00 WIB di ruang dosen,0,normal,Pesan Normal
+134,Teman-teman jangan lupa mengumpulkan tugas analisis dan perancangan sistem informasi sebelum jam 5 sore,0,normal,Pesan Normal
+135,Informasi perkuliahan mata kuliah Kecerdasan Buatan hari ini dialihkan menjadi diskusi kelompok daring,0,normal,Pesan Normal
+136,Berikut ringkasan catatan rapat evaluasi program kerja himpunan bulan ini terima kasih atas kehadirannya,0,normal,Pesan Normal
+137,Jadwal ujian tengah semester sudah tersedia di papan pengumuman fakultas dan sistem akademik masing-masing,0,normal,Pesan Normal
+138,Mohon mengisi daftar hadir praktikum basis data pada lembar presensi yang telah disediakan asisten lab,0,normal,Pesan Normal
+139,Terima kasih sudah mengirimkan revisi bab tiga laporan penelitian akan segera saya baca dan beri masukan,0,normal,Pesan Normal
+140,Rapat persiapan kegiatan pendadaran dan latihan rutin dilaksanakan sore ini di aula pukul 16.00 WIB,0,normal,Pesan Normal
+141,Silakan unduh silabus dan materi pertemuan sepuluh melalui e-learning resmi universitas,0,normal,Pesan Normal
+142,Bagi mahasiswa yang mengajukan surat izin penelitian silakan mengambil berkas di bagian tata usaha,0,normal,Pesan Normal
+143,Kelompok tiga dijadwalkan melakukan presentasi purwarupa aplikasi pada hari Selasa minggu depan,0,normal,Pesan Normal
+144,Selamat siang teman-teman link Zoom untuk seminar nasional teknologi informasi sudah dibagikan ketua kelas,0,normal,Pesan Normal
+145,Harap membawa kartu tanda mahasiswa saat mengikuti ujian akhir semester di ruang kelas,0,normal,Pesan Normal
+146,Evaluasi kinerja kepengurusan periode ini akan dibahas bersama pembina pada akhir pekan nanti,0,normal,Pesan Normal
+147,Buku referensi pemrograman mobile yang kamu pinjam kemarin sudah saya kembalikan ke perpustakaan,0,normal,Pesan Normal
+148,Mohon konfirmasi kehadiran anggota bidang pelatihan untuk agenda uji tanding persahabatan bulan depan,0,normal,Pesan Normal
+149,Pengumuman libur nasional perkuliahan ditiadakan dan akan diganti pada jadwal kuliah pengganti,0,normal,Pesan Normal
+150,Terima kasih atas partisipasi seluruh responden dalam pengisian kuesioner evaluasi sistem ini,0,normal,Pesan Normal
+151,Nilai kuis pemrograman web sudah dipublikasikan silakan periksa melalui akun akademik masing-masing,0,normal,Pesan Normal
+152,Diskusi penyusunan anggaran kegiatan tahunan kita mulai pukul 13.30 WIB di ruang sekretariat,0,normal,Pesan Normal
+153,Tolong bantu periksa kembali penomoran tabel dan daftar pustaka pada naskah jurnal sebelum dikirim,0,normal,Pesan Normal
+154,Sertifikat peserta pelatihan keamanan jaringan sudah dapat diambil di meja panitia,0,normal,Pesan Normal
+155,Selamat pagi rekan-rekan tim pengembang silakan lakukan pull request terbaru sebelum sesi code review,0,normal,Pesan Normal
+156,Jadwal konsultasi kartu hasil studi dibuka mulai hari Senin hingga Rabu pada jam kerja fakultas,0,normal,Pesan Normal
+157,Pesanan makanan Anda sedang dalam perjalanan menuju alamat tujuan mohon ditunggu,0,normal,Pesan Normal
+158,Terima kasih telah melakukan pembayaran tagihan listrik bulan ini melalui aplikasi resmi,0,normal,Pesan Normal
+159,Laporan keuangan bulanan sudah saya kirimkan ke email bendahara silakan dicek kembali,0,normal,Pesan Normal
+160,Halo San nanti sore jadi latihan bareng di lapangan kampus atau langsung kumpul di sekretariat,0,normal,Pesan Normal
+161,Meeting mingguan tim produk ditunda tiga puluh menit menjadi pukul 14.30 WIB,0,normal,Pesan Normal
+162,Terima kasih telah berbelanja di toko kami pesanan Anda sedang dikemas oleh penjual,0,normal,Pesan Normal
+163,Pengingat jadwal kontrol kesehatan gigi besok pagi pukul 09.00 WIB di klinik pratama,0,normal,Pesan Normal
+164,Halo pak paket buku yang dipesan sudah diterima oleh satpam komplek dalam kondisi baik,0,normal,Pesan Normal
+165,Berikut notulensi diskusi perencanaan proyek pengembangan antarmuka pengguna aplikasi,0,normal,Pesan Normal
+166,Jangan lupa membawa botol minum dan perlengkapan olahraga saat latihan fisik besok pagi,0,normal,Pesan Normal
+167,Saya sudah sampai di depan gerbang kampus ya kabari kalau kelas kamu sudah selesai,0,normal,Pesan Normal
+168,Pembayaran iuran kas bulanan sudah diterima terima kasih atas kerja samanya,0,normal,Pesan Normal
+169,Tolong kirimkan file desain poster ukuran 16:9 yang sudah direvisi kemarin ke grup panitia,0,normal,Pesan Normal
+170,Selamat pagi bu saya izin menginformasikan bahwa dokumen proposal kegiatan sudah ditandatangani,0,normal,Pesan Normal
+171,Jadwal kereta komuter berikutnya menuju stasiun tujuan akan tiba dalam lima menit,0,normal,Pesan Normal
+172,Terima kasih telah menghubungi layanan pelanggan kami tiket bantuan Anda sedang ditangani tim teknis,0,normal,Pesan Normal
+173,Besok pagi kita sarapan bareng sebelum berangkat ke lokasi kegiatan sosialisasi di sekolah mitra,0,normal,Pesan Normal
+174,Catatan pengeluaran logistik acara sudah saya rekap di lembar kerja silakan ditinjau,0,normal,Pesan Normal
+175,Halo kak untuk pemesanan konsumsi rapat besok totalnya tiga puluh kotak nasi ayam bakar,0,normal,Pesan Normal
+176,Progres pengerjaan modul halaman utama dan pengujian antarmuka sudah mencapai delapan puluh persen,0,normal,Pesan Normal
+177,Selamat ulang tahun semoga sehat selalu dan lancar segala urusan kuliah serta kariernya,0,normal,Pesan Normal
+178,Mohon maaf baru membalas pesan tadi masih ada kelas praktikum sampai sore,0,normal,Pesan Normal
+179,Daftar nama peserta yang sudah mengisi formulir pendaftaran sudah saya rekap dalam tabel,0,normal,Pesan Normal
+180,Cuaca sore ini mendung jangan lupa bawa jas hujan sebelum pulang dari kampus,0,normal,Pesan Normal
+181,Terima kasih atas masukannya tampilan warna dan tata letak halaman sudah disesuaikan,0,normal,Pesan Normal
+182,Sampai jumpa besok pagi di lokasi acara tepat waktu pukul delapan pagi,0,normal,Pesan Normal
+183,Pengingat pembayaran tagihan internet bulanan jatuh tempo tanggal 20 silakan bayar melalui kanal resmi,0,normal,Pesan Normal
+184,Paket belanja daring Anda dengan nomor resi JP88291029 telah tiba di kota tujuan,0,normal,Pesan Normal
+185,Informasi pemeliharaan sistem aplikasi akan berlangsung malam ini pukul 23.00 hingga 01.00 WIB,0,normal,Pesan Normal
+186,Terima kasih telah memperbarui kata sandi akun Anda secara berkala demi keamanan data,0,normal,Pesan Normal
+187,Undangan menghadiri seminar terbuka kewirausahaan sosial di auditorium utama hari Sabtu,0,normal,Pesan Normal
+188,Konfirmasi reservasi tempat diskusi kelompok untuk sepuluh orang pada hari Jumat sore,0,normal,Pesan Normal
+189,Pemberitahuan jadwal pemadaman listrik terencana di wilayah kecamatan untuk pemeliharaan jaringan,0,normal,Pesan Normal
+190,Halo rekan-rekan mohon bantuan mengisi kuesioner evaluasi penggunaan aplikasi setelah mencoba fitur simulasi,0,normal,Pesan Normal
+191,Ringkasan transaksi harian toko sudah tersimpan otomatis di laporan penjualan kasir,0,normal,Pesan Normal
+192,Selamat pagi berikut jadwal piket kebersihan dan inventaris peralatan latihan minggu ini,0,normal,Pesan Normal
+193,Terima kasih telah mendaftar sebagai relawan kegiatan literasi digital masyarakat,0,normal,Pesan Normal
+194,Dokumen panduan pengguna aplikasi sudah selesai disusun dan siap dicetak untuk lampiran,0,normal,Pesan Normal
+195,Mohon periksa kembali koneksi server lokal sebelum memulai sesi uji coba bersama responden,0,normal,Pesan Normal
+196,Hasil pengujian fungsionalitas seluruh tombol dan formulir berjalan lancar tanpa kendala,0,normal,Pesan Normal
+197,Halo kak desain banner saluran dan sampul video sudah selesai diekspor dalam resolusi tinggi,0,normal,Pesan Normal
+198,Rapat koordinasi panitia pelaksana akan membahas pembagian tugas moderator dan dokumentasi,0,normal,Pesan Normal
+199,Pengumuman jadwal pengambilan seragam anggota baru dilaksanakan hari Minggu pagi di sekretariat,0,normal,Pesan Normal
+200,Terima kasih telah meluangkan waktu untuk berdiskusi mengenai arsitektur basis data sistem,0,normal,Pesan Normal
+201,Pemberitahuan pembaruan kebijakan privasi layanan dapat dibaca langsung pada menu pengaturan aplikasi,0,normal,Pesan Normal
+202,Halo tim hasil analisis data responden menunjukkan peningkatan pemahaman setelah mengikuti simulasi,0,normal,Pesan Normal
+203,Selamat sore izin mengingatkan kembali jadwal pengumpulan berkas administrasi paling lambat Jumat,0,normal,Pesan Normal
+204,Laporan evaluasi kelayakan sistem menggunakan metode System Usability Scale telah selesai dihitung,0,normal,Pesan Normal
+205,Mohon pastikan seluruh perangkat terhubung ke jaringan Wi-Fi yang sama saat pengujian berlangsung,0,normal,Pesan Normal
+206,Terima kasih atas kerja keras seluruh anggota tim sehingga kegiatan berjalan tertib dan lancar,0,normal,Pesan Normal
+207,Jadwal evaluasi akhir semester akan diumumkan lebih lanjut oleh koordinator program studi,0,normal,Pesan Normal
+208,Selamat beristirahat dan sampai bertemu pada agenda diskusi berikutnya minggu depan,0,normal,Pesan Normal
+209,Halo kak tolong cek draf jadwal rapat koordinasi minggu depan di Google Docs yang kemarin kita bahas info selengkapnya menyusul,0,normal,Pesan Normal
+210,Pengingat pengisian Kartu Rencana Studi KRS semester genap ditutup besok melalui portal SIAKAD kampus harap diperhatikan bersama,0,normal,Pesan Normal
+211,Selamat pagi pak izin mengonfirmasi jadwal bimbingan skripsi hari Kamis pukul 10.00 WIB di ruang dosen terima kasih banyak,0,normal,Pesan Normal
+212,Teman-teman jangan lupa mengumpulkan tugas analisis dan perancangan sistem informasi sebelum jam 5 sore mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+213,Informasi perkuliahan mata kuliah Kecerdasan Buatan hari ini dialihkan menjadi diskusi kelompok daring salam hangat untuk semuanya,0,normal,Pesan Normal
+214,Berikut ringkasan catatan rapat evaluasi program kerja himpunan bulan ini terima kasih atas kehadirannya info selengkapnya menyusul,0,normal,Pesan Normal
+215,Jadwal ujian tengah semester sudah tersedia di papan pengumuman fakultas dan sistem akademik masing-masing harap diperhatikan bersama,0,normal,Pesan Normal
+216,Mohon mengisi daftar hadir praktikum basis data pada lembar presensi yang telah disediakan asisten lab terima kasih banyak,0,normal,Pesan Normal
+217,Terima kasih sudah mengirimkan revisi bab tiga laporan penelitian akan segera saya baca dan beri masukan mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+218,Rapat persiapan kegiatan pendadaran dan latihan rutin dilaksanakan sore ini di aula pukul 16.00 WIB salam hangat untuk semuanya,0,normal,Pesan Normal
+219,Silakan unduh silabus dan materi pertemuan sepuluh melalui e-learning resmi universitas info selengkapnya menyusul,0,normal,Pesan Normal
+220,Bagi mahasiswa yang mengajukan surat izin penelitian silakan mengambil berkas di bagian tata usaha harap diperhatikan bersama,0,normal,Pesan Normal
+221,Kelompok tiga dijadwalkan melakukan presentasi purwarupa aplikasi pada hari Selasa minggu depan terima kasih banyak,0,normal,Pesan Normal
+222,Selamat siang teman-teman link Zoom untuk seminar nasional teknologi informasi sudah dibagikan ketua kelas mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+223,Harap membawa kartu tanda mahasiswa saat mengikuti ujian akhir semester di ruang kelas salam hangat untuk semuanya,0,normal,Pesan Normal
+224,Evaluasi kinerja kepengurusan periode ini akan dibahas bersama pembina pada akhir pekan nanti info selengkapnya menyusul,0,normal,Pesan Normal
+225,Buku referensi pemrograman mobile yang kamu pinjam kemarin sudah saya kembalikan ke perpustakaan harap diperhatikan bersama,0,normal,Pesan Normal
+226,Mohon konfirmasi kehadiran anggota bidang pelatihan untuk agenda uji tanding persahabatan bulan depan terima kasih banyak,0,normal,Pesan Normal
+227,Pengumuman libur nasional perkuliahan ditiadakan dan akan diganti pada jadwal kuliah pengganti mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+228,Terima kasih atas partisipasi seluruh responden dalam pengisian kuesioner evaluasi sistem ini salam hangat untuk semuanya,0,normal,Pesan Normal
+229,Nilai kuis pemrograman web sudah dipublikasikan silakan periksa melalui akun akademik masing-masing info selengkapnya menyusul,0,normal,Pesan Normal
+230,Diskusi penyusunan anggaran kegiatan tahunan kita mulai pukul 13.30 WIB di ruang sekretariat harap diperhatikan bersama,0,normal,Pesan Normal
+231,Tolong bantu periksa kembali penomoran tabel dan daftar pustaka pada naskah jurnal sebelum dikirim terima kasih banyak,0,normal,Pesan Normal
+232,Sertifikat peserta pelatihan keamanan jaringan sudah dapat diambil di meja panitia mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+233,Selamat pagi rekan-rekan tim pengembang silakan lakukan pull request terbaru sebelum sesi code review salam hangat untuk semuanya,0,normal,Pesan Normal
+234,Jadwal konsultasi kartu hasil studi dibuka mulai hari Senin hingga Rabu pada jam kerja fakultas info selengkapnya menyusul,0,normal,Pesan Normal
+235,Pesanan makanan Anda sedang dalam perjalanan menuju alamat tujuan mohon ditunggu harap diperhatikan bersama,0,normal,Pesan Normal
+236,Terima kasih telah melakukan pembayaran tagihan listrik bulan ini melalui aplikasi resmi terima kasih banyak,0,normal,Pesan Normal
+237,Laporan keuangan bulanan sudah saya kirimkan ke email bendahara silakan dicek kembali mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+238,Halo San nanti sore jadi latihan bareng di lapangan kampus atau langsung kumpul di sekretariat salam hangat untuk semuanya,0,normal,Pesan Normal
+239,Meeting mingguan tim produk ditunda tiga puluh menit menjadi pukul 14.30 WIB info selengkapnya menyusul,0,normal,Pesan Normal
+240,Terima kasih telah berbelanja di toko kami pesanan Anda sedang dikemas oleh penjual harap diperhatikan bersama,0,normal,Pesan Normal
+241,Pengingat jadwal kontrol kesehatan gigi besok pagi pukul 09.00 WIB di klinik pratama terima kasih banyak,0,normal,Pesan Normal
+242,Halo pak paket buku yang dipesan sudah diterima oleh satpam komplek dalam kondisi baik mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+243,Berikut notulensi diskusi perencanaan proyek pengembangan antarmuka pengguna aplikasi salam hangat untuk semuanya,0,normal,Pesan Normal
+244,Jangan lupa membawa botol minum dan perlengkapan olahraga saat latihan fisik besok pagi info selengkapnya menyusul,0,normal,Pesan Normal
+245,Saya sudah sampai di depan gerbang kampus ya kabari kalau kelas kamu sudah selesai harap diperhatikan bersama,0,normal,Pesan Normal
+246,Pembayaran iuran kas bulanan sudah diterima terima kasih atas kerja samanya terima kasih banyak,0,normal,Pesan Normal
+247,Tolong kirimkan file desain poster ukuran 16:9 yang sudah direvisi kemarin ke grup panitia mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+248,Selamat pagi bu saya izin menginformasikan bahwa dokumen proposal kegiatan sudah ditandatangani salam hangat untuk semuanya,0,normal,Pesan Normal
+249,Jadwal kereta komuter berikutnya menuju stasiun tujuan akan tiba dalam lima menit info selengkapnya menyusul,0,normal,Pesan Normal
+250,Terima kasih telah menghubungi layanan pelanggan kami tiket bantuan Anda sedang ditangani tim teknis harap diperhatikan bersama,0,normal,Pesan Normal
+251,Besok pagi kita sarapan bareng sebelum berangkat ke lokasi kegiatan sosialisasi di sekolah mitra terima kasih banyak,0,normal,Pesan Normal
+252,Catatan pengeluaran logistik acara sudah saya rekap di lembar kerja silakan ditinjau mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+253,Halo kak untuk pemesanan konsumsi rapat besok totalnya tiga puluh kotak nasi ayam bakar salam hangat untuk semuanya,0,normal,Pesan Normal
+254,Progres pengerjaan modul halaman utama dan pengujian antarmuka sudah mencapai delapan puluh persen info selengkapnya menyusul,0,normal,Pesan Normal
+255,Selamat ulang tahun semoga sehat selalu dan lancar segala urusan kuliah serta kariernya harap diperhatikan bersama,0,normal,Pesan Normal
+256,Mohon maaf baru membalas pesan tadi masih ada kelas praktikum sampai sore terima kasih banyak,0,normal,Pesan Normal
+257,Daftar nama peserta yang sudah mengisi formulir pendaftaran sudah saya rekap dalam tabel mohon kabari jika sudah dibaca,0,normal,Pesan Normal
+258,Cuaca sore ini mendung jangan lupa bawa jas hujan sebelum pulang dari kampus salam hangat untuk semuanya,0,normal,Pesan Normal
+259,Terima kasih atas masukannya tampilan warna dan tata letak halaman sudah disesuaikan info selengkapnya menyusul,0,normal,Pesan Normal
+260,Sampai jumpa besok pagi di lokasi acara tepat waktu pukul delapan pagi harap diperhatikan bersama,0,normal,Pesan Normal
