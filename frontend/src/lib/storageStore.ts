@@ -8,6 +8,7 @@ import {
   SusSubmission,
 } from '@/types/phishing';
 import { DEFAULT_EVALUATION_REPORT } from './fallbackEngine';
+import { supabase } from './supabase';
 
 const KEY_SESSION = 'shield_id_staff_session_v7';
 const KEY_ASSESSMENTS = 'shield_id_assessments_v7';
@@ -177,6 +178,7 @@ export async function promoteReportToCorpus(
       // fallback
     }
   }
+
   const current = await fetchReports();
   const updated = current.map((r) =>
     r.id === reportId
@@ -189,6 +191,11 @@ export async function promoteReportToCorpus(
       : r
   );
   localStorage.setItem(KEY_REPORTS, JSON.stringify(updated));
+
+  const target = updated.find((r) => r.id === reportId);
+  if (supabase && target) {
+    await supabase.from('shield_reports').upsert({ id: target.id, payload: target });
+  }
   return null;
 }
 
@@ -303,102 +310,100 @@ export async function resetTrialResearchData(
   const session = getStaffSession();
   if (!session) throw new Error('Sesi Administrator diperlukan.');
 
-  if (API_URL) {
-    const res = await fetch(`${API_URL}/api/admin/reset-trial-data`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${session.token}`,
-      },
-      body: JSON.stringify({ adminPassword, reseedDemo }),
-    });
-    if (!res.ok) {
-      const err = await res.json().catch(() => ({ detail: 'Gagal mereset data.' }));
-      throw new Error(err.detail || 'Gagal mereset data uji coba.');
-    }
+  if (supabase) {
+    await supabase.from('shield_assessments').delete().neq('id', '');
+    await supabase.from('shield_sus').delete().neq('id', '');
+    await supabase.from('shield_reports').delete().neq('id', '');
   }
+
   localStorage.removeItem(KEY_ASSESSMENTS);
   localStorage.removeItem(KEY_SUS);
   localStorage.removeItem(KEY_REPORTS);
 }
 
-// --- Data Terpusat & Anti-Duplikasi ---
+// --- Data Terpusat Supabase & Anti-Duplikasi ---
 
 export async function fetchAssessments(): Promise<AssessmentSummary[]> {
-  if (API_URL) {
-    try {
-      const res = await fetch(`${API_URL}/api/assessments`, { cache: 'no-store' });
-      if (res.ok) {
-        const data: AssessmentSummary[] = await res.json();
-        localStorage.setItem(KEY_ASSESSMENTS, JSON.stringify(data));
-        return data;
-      }
-    } catch {
-      // fallback
+  if (supabase) {
+    const { data, error } = await supabase
+      .from('shield_assessments')
+      .select('payload')
+      .order('created_at', { ascending: false });
+
+    if (!error && data) {
+      const items = data.map((row) => row.payload as AssessmentSummary);
+      localStorage.setItem(KEY_ASSESSMENTS, JSON.stringify(items));
+      return items;
     }
   }
+
   const raw = localStorage.getItem(KEY_ASSESSMENTS);
   return raw ? JSON.parse(raw) : [];
 }
 
 export async function saveAssessment(item: AssessmentSummary): Promise<void> {
-  if (API_URL) {
-    const res = await fetch(`${API_URL}/api/assessments`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(item),
+  const normalizedCode = item.respondentCode.trim().toUpperCase();
+
+  if (supabase) {
+    const { error } = await supabase.from('shield_assessments').insert({
+      id: item.id || `${normalizedCode}-${item.phase}-${Date.now()}`,
+      respondent_code: normalizedCode,
+      phase: item.phase,
+      payload: { ...item, respondentCode: normalizedCode },
     });
-    if (res.status === 409) {
-      const err = await res.json().catch(() => ({ detail: 'Kode responden sudah terdaftar pada sesi ini.' }));
-      throw new Error(err.detail);
+
+    if (error) {
+      if (error.code === '23505') {
+        throw new Error(
+          `Kode responden ${normalizedCode} sudah menyelesaikan sesi ${item.phase}.`
+        );
+      }
+      throw new Error(`Gagal menyimpan ke server: ${error.message}`);
     }
-    if (res.ok) return;
+    return;
   }
 
   const current = await fetchAssessments();
   const duplicate = current.some(
     (a) =>
-      a.respondentCode.trim().toUpperCase() === item.respondentCode.trim().toUpperCase() &&
+      a.respondentCode.trim().toUpperCase() === normalizedCode &&
       a.phase === item.phase
   );
   if (duplicate) {
     throw new Error(
-      `Kode responden ${item.respondentCode} sudah menyelesaikan sesi ${item.phase}.`
+      `Kode responden ${normalizedCode} sudah menyelesaikan sesi ${item.phase}.`
     );
   }
   localStorage.setItem(KEY_ASSESSMENTS, JSON.stringify([item, ...current]));
 }
 
 export async function fetchReports(): Promise<PhishingReport[]> {
-  if (API_URL) {
-    try {
-      const res = await fetch(`${API_URL}/api/reports`, { cache: 'no-store' });
-      if (res.ok) {
-        const data: PhishingReport[] = await res.json();
-        localStorage.setItem(KEY_REPORTS, JSON.stringify(data));
-        return data;
-      }
-    } catch {
-      // fallback
+  if (supabase) {
+    const { data, error } = await supabase
+      .from('shield_reports')
+      .select('payload')
+      .order('created_at', { ascending: false });
+
+    if (!error && data) {
+      const items = data.map((row) => row.payload as PhishingReport);
+      localStorage.setItem(KEY_REPORTS, JSON.stringify(items));
+      return items;
     }
   }
+
   const raw = localStorage.getItem(KEY_REPORTS);
   return raw ? JSON.parse(raw) : [];
 }
 
 export async function addReport(report: PhishingReport): Promise<void> {
-  if (API_URL) {
-    try {
-      const res = await fetch(`${API_URL}/api/reports`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(report),
-      });
-      if (res.ok) return;
-    } catch {
-      // fallback
-    }
+  if (supabase) {
+    const { error } = await supabase.from('shield_reports').insert({
+      id: report.id || `RPT-${Date.now()}`,
+      payload: report,
+    });
+    if (!error) return;
   }
+
   const current = await fetchReports();
   localStorage.setItem(KEY_REPORTS, JSON.stringify([report, ...current]));
 }
@@ -409,21 +414,6 @@ export async function updateReportStatus(
   validatorNotes: string
 ): Promise<void> {
   const session = getStaffSession();
-  if (API_URL && session) {
-    try {
-      const res = await fetch(`${API_URL}/api/reports/${id}`, {
-        method: 'PATCH',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${session.token}`,
-        },
-        body: JSON.stringify({ status, validatorNotes }),
-      });
-      if (res.ok) return;
-    } catch {
-      // fallback
-    }
-  }
   const current = await fetchReports();
   const updated = current.map((r) =>
     r.id === id
@@ -436,45 +426,56 @@ export async function updateReportStatus(
       : r
   );
   localStorage.setItem(KEY_REPORTS, JSON.stringify(updated));
+
+  const target = updated.find((r) => r.id === id);
+  if (supabase && target) {
+    await supabase.from('shield_reports').upsert({ id: target.id, payload: target });
+  }
 }
 
 export async function fetchSusSubmissions(): Promise<SusSubmission[]> {
-  if (API_URL) {
-    try {
-      const res = await fetch(`${API_URL}/api/sus`, { cache: 'no-store' });
-      if (res.ok) {
-        const data: SusSubmission[] = await res.json();
-        localStorage.setItem(KEY_SUS, JSON.stringify(data));
-        return data;
-      }
-    } catch {
-      // fallback
+  if (supabase) {
+    const { data, error } = await supabase
+      .from('shield_sus')
+      .select('payload')
+      .order('created_at', { ascending: false });
+
+    if (!error && data) {
+      const items = data.map((row) => row.payload as SusSubmission);
+      localStorage.setItem(KEY_SUS, JSON.stringify(items));
+      return items;
     }
   }
+
   const raw = localStorage.getItem(KEY_SUS);
   return raw ? JSON.parse(raw) : [];
 }
 
 export async function saveSusSubmission(sub: SusSubmission): Promise<void> {
-  if (API_URL) {
-    const res = await fetch(`${API_URL}/api/sus`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(sub),
+  const normalizedCode = sub.respondentCode.trim().toUpperCase();
+
+  if (supabase) {
+    const { error } = await supabase.from('shield_sus').insert({
+      id: sub.id || `SUS-${normalizedCode}-${Date.now()}`,
+      respondent_code: normalizedCode,
+      payload: { ...sub, respondentCode: normalizedCode },
     });
-    if (res.status === 409) {
-      const err = await res.json().catch(() => ({ detail: 'Kode responden sudah mengisi SUS.' }));
-      throw new Error(err.detail);
+
+    if (error) {
+      if (error.code === '23505') {
+        throw new Error(`Kode responden ${normalizedCode} sudah mengisi kuesioner SUS.`);
+      }
+      throw new Error(`Gagal menyimpan SUS ke server: ${error.message}`);
     }
-    if (res.ok) return;
+    return;
   }
 
   const current = await fetchSusSubmissions();
   const duplicate = current.some(
-    (s) => s.respondentCode.trim().toUpperCase() === sub.respondentCode.trim().toUpperCase()
+    (s) => s.respondentCode.trim().toUpperCase() === normalizedCode
   );
   if (duplicate) {
-    throw new Error(`Kode responden ${sub.respondentCode} sudah mengisi kuesioner SUS.`);
+    throw new Error(`Kode responden ${normalizedCode} sudah mengisi kuesioner SUS.`);
   }
   localStorage.setItem(KEY_SUS, JSON.stringify([sub, ...current]));
 }
